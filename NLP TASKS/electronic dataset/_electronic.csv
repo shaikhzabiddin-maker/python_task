@@ -1,0 +1,81 @@
+review_id,asin,product_category,review_title,review_text,rating,verified_purchase,review_date
+1,B001,Electronics,Good value,Works as expected,5,true,2026-01-03
+2,B002,Electronics,Average,Decent but battery drains fast,3,true,2026-01-04
+3,B003,Electronics,Excellent sound,Clear audio and comfortable,5,true,2026-01-05
+4,B004,Electronics,Not great,Stopped working after a week,1,false,2026-01-06
+5,B005,Electronics,Pretty good,Easy setup and solid performance,4,true,2026-01-07
+6,B006,Electronics,Okay,Build quality could be better,3,true,2026-01-08
+7,B007,Electronics,Loved it,Very satisfied with the purchase,5,true,2026-01-09
+8,B008,Electronics,Disappointed,Overheats during use,2,false,2026-01-10
+9,B009,Electronics,Works well,No issues so far,4,true,2026-01-11
+10,B010,Electronics,Cheap but fine,Good for the price,3,true,2026-01-12
+11,B011,Electronics,Great buy,Fast delivery and works perfectly,5,true,2026-01-13
+12,B012,Electronics,Just okay,Does the job,3,false,2026-01-14
+13,B013,Electronics,Very useful,Helpful and reliable,5,true,2026-01-15
+14,B014,Electronics,Had issues,One feature was defective,2,true,2026-01-16
+15,B015,Electronics,Happy with it,Compact and efficient,4,true,2026-01-17
+16,B016,Electronics,Not bad,Meets expectations,4,false,2026-01-18
+17,B017,Electronics,Fantastic,Exceeded expectations,5,true,2026-01-19
+18,B018,Electronics,Poor quality,Broke quickly,1,false,2026-01-20
+19,B019,Electronics,Solid product,Works as advertised,4,true,2026-01-21
+20,B020,Electronics,Love it,Perfect for daily use,5,true,2026-01-22
+21,B021,Electronics,Good choice,Reliable and easy to use,4,true,2026-01-23
+22,B022,Electronics,Very good,Works better than expected,5,true,2026-01-24
+23,B023,Electronics,Average,Nothing special but okay,3,false,2026-01-25
+24,B024,Electronics,Excellent,Strong performance and battery life,5,true,2026-01-26
+25,B025,Electronics,Could be better,Sound is fine but bulky,3,true,2026-01-27
+26,B026,Electronics,Great value,Excellent for the price,5,true,2026-01-28
+27,B027,Electronics,Not satisfied,Arrived damaged,1,false,2026-01-29
+28,B028,Electronics,Works nicely,Simple and effective,4,true,2026-01-30
+29,B029,Electronics,Pretty decent,Good features and easy setup,4,true,2026-01-31
+30,B030,Electronics,Meh,Average quality,2,true,2026-02-01
+31,B031,Electronics,Very helpful,Useful for everyday tasks,5,true,2026-02-02
+32,B032,Electronics,Bad purchase,Stopped charging,1,false,2026-02-03
+33,B033,Electronics,Nice product,Feels durable,4,true,2026-02-04
+34,B034,Electronics,Works great,No complaints so far,5,true,2026-02-05
+35,B035,Electronics,Okayish,Acceptable for casual use,3,false,2026-02-06
+36,B036,Electronics,Excellent deal,Great quality at this price,5,true,2026-02-07
+37,B037,Electronics,Not impressed,Performance is weak,2,true,2026-02-08
+38,B038,Electronics,Good enough,Satisfies basic needs,4,true,2026-02-09
+39,B039,Electronics,Loved it,Very practical and smooth,5,true,2026-02-10
+40,B040,Electronics,Disappointing,Expected more for the money,2,false,2026-02-11
+41,B041,Electronics,Superb,Top-notch and reliable,5,true,2026-02-12
+42,B042,Electronics,Fair,Works with minor issues,3,true,2026-02-13
+43,B043,Electronics,Great sound,Audio is crisp and loud,5,true,2026-02-14
+44,B044,Electronics,So-so,Battery life is average,3,false,2026-02-15
+45,B045,Electronics,Excellent build,Feels premium,5,true,2026-02-16
+46,B046,Electronics,Bad quality,Materials feel cheap,1,false,2026-02-17
+47,B047,Electronics,Very convenient,Easy to carry and use,4,true,2026-02-18
+48,B048,Electronics,Works well enough,Meets my needs,4,true,2026-02-19
+49,B049,Electronics,Highly recommend,Very satisfied overall,5,true,2026-02-20
+50,B050,Electronics,Not worth it,Too many problems,1,false,2026-02-21
+51,B051,Electronics,Good pick,Simple and dependable,4,true,2026-02-22
+52,B052,Electronics,Works fine,Nothing to complain about,3,true,2026-02-23
+53,B053,Electronics,Excellent choice,Great performance overall,5,true,2026-02-24
+54,B054,Electronics,Poor,Defective out of the box,1,false,2026-02-25
+55,B055,Electronics,Happy,Does what I need,4,true,2026-02-26
+56,B056,Electronics,Very nice,User-friendly and fast,5,true,2026-02-27
+57,B057,Electronics,Average product,Could be better built,3,true,2026-02-28
+58,B058,Electronics,Great quality,Solid and durable,5,true,2026-03-01
+59,B059,Electronics,Not good,Stopped working soon,1,false,2026-03-02
+60,B060,Electronics,Pretty good,Good performance for daily use,4,true,2026-03-03
+61,B061,Electronics,Excellent,Very reliable,5,true,2026-03-04
+62,B062,Electronics,Okay product,Works but not amazing,3,false,2026-03-05
+63,B063,Electronics,Good enough,Meets expectations,4,true,2026-03-06
+64,B064,Electronics,Bad experience,Failed after a few days,1,false,2026-03-07
+65,B065,Electronics,Fantastic,Exactly what I needed,5,true,2026-03-08
+66,B066,Electronics,Acceptable,Does the job well enough,3,true,2026-03-09
+67,B067,Electronics,Strong performer,Very smooth operation,5,true,2026-03-10
+68,B068,Electronics,Could improve,Battery life is limited,3,false,2026-03-11
+69,B069,Electronics,Very satisfied,Good value and quality,5,true,2026-03-12
+70,B070,Electronics,Not satisfied,Missing advertised features,2,false,2026-03-13
+71,B071,Electronics,Top quality,Excellent across the board,5,true,2026-03-14
+72,B072,Electronics,Okay for price,Works as expected,4,true,2026-03-15
+73,B073,Electronics,Awesome,Fast and reliable,5,true,2026-03-16
+74,B074,Electronics,Poorly made,Feels flimsy,1,false,2026-03-17
+75,B075,Electronics,Good product,Happy with purchase,4,true,2026-03-18
+76,B076,Electronics,Just fine,Suitable for basic use,3,true,2026-03-19
+77,B077,Electronics,Excellent device,Performs very well,5,true,2026-03-20
+78,B078,Electronics,Not great,Quality below expectations,2,false,2026-03-21
+79,B079,Electronics,Very useful,Helps me a lot,5,true,2026-03-22
+80,B080,Electronics,Decent,Works with minor issues,3,true,2026-03-23
